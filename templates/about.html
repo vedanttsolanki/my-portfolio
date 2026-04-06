@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Vedant Solanki</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h1>Vedant Solanki</h1>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h2>About Me</h2>
+        <p>The person behind the code</p>
+    </section>
+
+    <section class="about-container">
+
+        <div class="about-grid">
+
+            <div class="about-left">
+                <div class="about-card">
+                    <p class="about-label">// Who I am</p>
+                    <h3>Vedant Solanki</h3>
+                    <p class="about-role">CS Student & Security Researcher</p>
+                    <div class="about-details">
+                        <div class="detail-row">
+                            <span class="detail-label">School</span>
+                            <span class="detail-value">UMass Lowell</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Major</span>
+                            <span class="detail-value">Computer Science</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Concentration</span>
+                            <span class="detail-value">Cybersecurity</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Focus</span>
+                            <span class="detail-value">Network Security</span>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-label">Graduation</span>
+                            <span class="detail-value">May 2027</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-right">
+                <div class="about-section">
+                    <p class="about-label">// My story</p>
+                    <p class="about-text">
+                        I'm a third year Computer Science student at UMass Lowell
+                        concentrating in Cybersecurity with a focus on network security.
+                        I'm passionate about understanding how systems work at a deep level —
+                        not just how to use them, but how to break them, secure them,
+                        and build them better.
+                    </p>
+                    <p class="about-text">
+                        From exploiting buffer overflows at the assembly level to building
+                        fully encrypted peer-to-peer file transfer systems from scratch,
+                        I enjoy working on problems that sit at the intersection of
+                        systems programming and real-world security.
+                    </p>
+                </div>
+
+                <div class="about-section">
+                    <p class="about-label">// What I do</p>
+                    <p class="about-text">
+                        Outside of coursework I work as a CIS Lab Assistant and Tutor
+                        at UMass Lowell — helping students debug C and C++ programs,
+                        understand memory management, and avoid security anti-patterns.
+                        Teaching has made me a much better engineer because explaining
+                        something clearly forces you to truly understand it.
+                    </p>
+                </div>
+
+                <div class="about-section">
+                    <p class="about-label">// Where I'm headed</p>
+                    <p class="about-text">
+                        My goal is to work in network security — specifically in areas
+                        like intrusion detection, network traffic analysis, and
+                        offensive security. I want to be the kind of engineer who
+                        understands attacks deeply enough to build defenses that actually work.
+                    </p>
+                </div>
+
+                <div class="about-section">
+                    <p class="about-label">// Certifications</p>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <span class="cert-dot"></span>
+                            <div>
+                                <p class="cert-name">Google Cybersecurity Certificate</p>
+                                <p class="cert-sub">Play It Safe: Manage Security Risk — Jun 2025</p>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <span class="cert-dot"></span>
+                            <div>
+                                <p class="cert-name">Google Cybersecurity Certificate</p>
+                                <p class="cert-sub">Foundations of Cybersecurity — Feb 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="about-cta">
+            <a href="/projects" class="btn btn-primary">View My Projects</a>
+            <a href="/resume" class="btn btn-secondary">Download Resume</a>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Built with 🐍 Python & Flask by <span>Vedant Solanki</span></p>
+    </footer>
+
+</body>
+
+</html>

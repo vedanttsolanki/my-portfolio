@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Vedant Solanki</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <nav>
+        <h1>Vedant Solanki</h1>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a href="/contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="page-header">
+        <h2>Projects</h2>
+        <p>Real security tools built from scratch</p>
+    </section>
+
+    <section class="projects-container">
+
+        <div class="project-card">
+            <div class="project-header">
+                <div>
+                    <h3>SecureDrop</h3>
+                    <p class="project-subtitle">Encrypted Peer-to-Peer File Transfer</p>
+                </div>
+                <span class="project-tag">Python</span>
+            </div>
+            <p class="project-description">
+                Built a full command-line secure file transfer system modeled after Apple AirDrop —
+                but with real cryptographic security. The system handles user registration,
+                authenticated login, encrypted contact storage, live LAN peer discovery,
+                and end-to-end encrypted file transfer.
+            </p>
+            <div class="project-highlights">
+                <p class="highlight-title">// Key security features</p>
+                <ul>
+                    <li>SHA-256 password hashing with brute-force lockout after 5 attempts</li>
+                    <li>Email OTP verification via Gmail SMTP — 6 digit code, 15 minute expiry</li>
+                    <li>AES-CBC-256 encrypted contact storage — contacts unreadable without login</li>
+                    <li>UDP broadcast peer discovery on port 5142 with mutual authentication</li>
+                    <li>TLS encrypted file transfer on port 5143 with RSA key pairs</li>
+                    <li>SHA-256 checksum verification — guarantees file integrity end to end</li>
+                </ul>
+            </div>
+            <div class="project-tags">
+                <span class="tag">AES-CBC-256</span>
+                <span class="tag">SHA-256</span>
+                <span class="tag">TLS</span>
+                <span class="tag">RSA</span>
+                <span class="tag">UDP</span>
+                <span class="tag">SMTP</span>
+                <span class="tag">Python</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <div>
+                    <h3>Buffer Overflow Attack</h3>
+                    <p class="project-subtitle">Stack Exploitation & Privilege Escalation</p>
+                </div>
+                <span class="project-tag">C / GDB</span>
+            </div>
+            <p class="project-description">
+                Performed a real stack-based buffer overflow attack on a SUID root binary —
+                overflowing the credentials buffer to overwrite the login result variable,
+                bypassing authentication entirely and spawning a root shell without valid credentials.
+            </p>
+            <div class="project-highlights">
+                <p class="highlight-title">// What was accomplished</p>
+                <ul>
+                    <li>Used GDB to inspect stack memory layout and identify exact overflow offset</li>
+                    <li>Bypassed authentication on a SUID root binary via buffer overflow</li>
+                    <li>Successfully escalated privileges to root — confirmed via whoami</li>
+                    <li>Researched and documented stack canaries and ASLR as mitigations</li>
+                </ul>
+            </div>
+            <div class="project-tags">
+                <span class="tag">C</span>
+                <span class="tag">GDB</span>
+                <span class="tag">x86-64</span>
+                <span class="tag">Linux</span>
+                <span class="tag">Buffer Overflow</span>
+                <span class="tag">ASLR</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <div>
+                    <h3>NAT & 802.11 WiFi Protocol Analysis</h3>
+                    <p class="project-subtitle">Live Network Traffic Analysis</p>
+                </div>
+                <span class="project-tag">Wireshark</span>
+            </div>
+            <p class="project-description">
+                Performed dual-capture NAT analysis comparing home-side and ISP-side packet
+                captures — identifying exact source IP and port rewrites per packet and
+                reconstructing a full NAT translation table for a live HTTP session. Also
+                traced a complete 802.11 wireless association lifecycle from beacon frames
+                to successful re-association.
+            </p>
+            <div class="project-highlights">
+                <p class="highlight-title">// Key findings</p>
+                <ul>
+                    <li>Reconstructed full NAT translation table from live pcap traces</li>
+                    <li>Traced complete 802.11 lifecycle — beacons, SYN, deauth, WPA failure, re-association</li>
+                    <li>Identified MAC address roles across wireless link-layer and IP-layer boundaries</li>
+                    <li>Analyzed failed WPA association attempt and successful re-association</li>
+                </ul>
+            </div>
+            <div class="project-tags">
+                <span class="tag">Wireshark</span>
+                <span class="tag">NAT</span>
+                <span class="tag">802.11</span>
+                <span class="tag">TCP/IP</span>
+                <span class="tag">WPA</span>
+                <span class="tag">pcap</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-header">
+                <div>
+                    <h3>TCP Protocol Analysis</h3>
+                    <p class="project-subtitle">Bulk File Transfer & Congestion Control</p>
+                </div>
+                <span class="project-tag">Wireshark</span>
+            </div>
+            <p class="project-description">
+                Captured and analyzed a live 150 KB TCP file transfer — tracing the full
+                3-way handshake, measuring per-segment RTT, and computing EstimatedRTT
+                using the weighted moving average formula. Identified slow start and
+                congestion avoidance transitions using the Stevens sequence number plot.
+            </p>
+            <div class="project-highlights">
+                <p class="highlight-title">// Key analysis</p>
+                <ul>
+                    <li>Traced full SYN / SYNACK / ACK 3-way handshake on live traffic</li>
+                    <li>Computed EstimatedRTT using weighted moving average formula</li>
+                    <li>Identified slow start and congestion avoidance from Stevens plot</li>
+                    <li>Analyzed receiver window sizes and retransmission events</li>
+                </ul>
+            </div>
+            <div class="project-tags">
+                <span class="tag">Wireshark</span>
+                <span class="tag">TCP</span>
+                <span class="tag">RTT</span>
+                <span class="tag">Congestion Control</span>
+                <span class="tag">pcap</span>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>Built with 🐍 Python & Flask by <span>Vedant Solanki</span></p>
+    </footer>
+
+</body>
+
+</html>
